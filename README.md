@@ -69,7 +69,7 @@ print("Predicted Salary:", predicted_salary[0])
 ```
 
 ## Output:
-![Decision Tree Regressor Model for Predicting the Salary of the Employee](sam.png)
+<img width="915" height="705" alt="image" src="https://github.com/user-attachments/assets/7a5ac46d-e8f6-4344-aa29-e5acaac305e3" />
 
 
 ## Result:
